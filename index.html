@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>阅源 · RSS 阅读器</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-rss" viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M20 8a8 8 0 0 0-14-2L3 9m0-6v6h6m-5 7a8 8 0 0 0 14 2l3-3m0 6v-6h-6"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="m12 3 2.3 6.7L21 12l-6.7 2.3L12 21l-2.3-6.7L3 12l6.7-2.3L12 3Z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-9 9M19 14v5H5V5h5"/></symbol>
+    <symbol id="settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="currentColor"/><circle cx="15" cy="17" r="2" fill="currentColor"/></symbol>
+  </svg>
+  <div class="layout">
+    <aside class="sidebar" aria-label="阅读导航">
+      <div class="brand">
+        <div class="brand-mark"><svg class="icon"><use href="#icon-rss"/></svg></div>
+        <div><strong>阅源</strong><span>PERSONAL RSS</span></div>
+      </div>
+      <nav>
+        <div class="nav-group">
+          <div class="nav-heading">阅读</div>
+          <button class="nav-item active" data-view="all"><svg class="icon"><use href="#layers"/></svg>全部文章</button>
+          <button class="nav-item" data-view="saved"><svg class="icon"><use href="#bookmark"/></svg>我的收藏</button>
+          <button class="nav-item" data-view="history"><svg class="icon"><use href="#check"/></svg>阅读记录</button>
+        </div>
+        <div class="nav-group categories-group">
+          <div class="nav-heading">频道</div>
+          <div id="categories" class="categories"></div>
+        </div>
+      </nav>
+      <div class="side-foot"><span class="side-dot"></span> 本地阅读空间</div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div class="breadcrumb"><span>阅读空间</span><span class="slash">/</span><strong id="crumb">全部文章</strong></div>
+        <div class="top-actions">
+          <button id="status-button" class="quiet-button"><svg class="icon"><use href="#settings"/></svg><span>订阅状态</span></button>
+          <button id="refresh" class="primary"><svg class="icon"><use href="#icon-refresh"/></svg><span>刷新</span></button>
+        </div>
+      </header>
+      <div class="content">
+        <section class="page-heading">
+          <div class="eyebrow"><span></span> READING FEED</div>
+          <h1 id="page-title">全部文章</h1>
+          <p id="page-description">按发布时间浏览各订阅源的最新文章。</p>
+        </section>
+        <div class="toolbar">
+          <div class="tabs" role="group" aria-label="阅读状态">
+            <button data-filter="all" class="selected" aria-pressed="true">全部</button>
+            <button data-filter="unread" aria-pressed="false">未读</button>
+            <button data-filter="read" aria-pressed="false">已读</button>
+          </div>
+          <div class="filters">
+            <label class="source-select"><span class="sr-only">订阅源</span><select id="source"><option value="">全部来源</option></select></label>
+          <label class="search-box"><svg class="icon"><use href="#icon-search"/></svg><span class="sr-only">搜索标题</span><input id="search" type="search" placeholder="搜索标题"></label>
+          </div>
+        </div>
+        <div id="notice" role="status" class="notice" hidden></div>
+        <div id="articles" class="articles" aria-live="polite"></div>
+        <button id="more" class="more" hidden>加载更多</button>
+      </div>
+    </main>
+  </div>
+  <dialog id="status-dialog">
+    <div class="dialog-head"><div><div class="eyebrow">FEED STATUS</div><h2>订阅采集状态</h2></div><button id="close-status" class="quiet-button" aria-label="关闭">关闭</button></div>
+    <p id="status-summary"></p>
+    <div id="status-list"></div>
+  </dialog>
+  <div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

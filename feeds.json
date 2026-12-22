@@ -1,0 +1,112 @@
+[
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "category": "AI与前沿技术",
+    "url": "https://simonwillison.net/atom/entries/",
+    "website": "https://simonwillison.net/",
+    "language": "en",
+    "description": "AI 工具、模型与技术实践",
+    "enabled": true
+  },
+  {
+    "id": "python-blog",
+    "name": "Python Blog",
+    "category": "软件开发",
+    "url": "https://blog.python.org/feeds/posts/default?alt=rss",
+    "website": "https://blog.python.org/",
+    "language": "en",
+    "description": "Python 官方博客",
+    "enabled": false
+  },
+  {
+    "id": "federal-reserve",
+    "name": "Federal Reserve",
+    "category": "金融经济",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "website": "https://www.federalreserve.gov/",
+    "language": "en",
+    "description": "美联储新闻与政策公告",
+    "enabled": false
+  },
+  {
+    "id": "ben-evans",
+    "name": "Benedict Evans",
+    "category": "商业与投资",
+    "url": "https://www.ben-evans.com/benedictevans?format=rss",
+    "website": "https://www.ben-evans.com/",
+    "language": "en",
+    "description": "科技产业与商业观察",
+    "enabled": true
+  },
+  {
+    "id": "josh-comeau",
+    "name": "Josh W. Comeau",
+    "category": "独立开发",
+    "url": "https://www.joshwcomeau.com/rss.xml",
+    "website": "https://www.joshwcomeau.com/",
+    "language": "en",
+    "description": "独立开发者的前端与教学文章",
+    "enabled": false
+  },
+  {
+    "id": "behavioral-scientist",
+    "name": "Behavioral Scientist",
+    "category": "心理与认知",
+    "url": "https://behavioralscientist.org/feed/",
+    "website": "https://behavioralscientist.org/",
+    "language": "en",
+    "description": "行为科学与认知研究",
+    "enabled": true
+  },
+  {
+    "id": "quanta",
+    "name": "Quanta Magazine",
+    "category": "科学探索",
+    "url": "https://www.quantamagazine.org/feed/",
+    "website": "https://www.quantamagazine.org/",
+    "language": "en",
+    "description": "数学、物理与生命科学报道",
+    "enabled": false
+  },
+  {
+    "id": "mental-floss",
+    "name": "Mental Floss",
+    "category": "随机发现",
+    "url": "https://www.mentalfloss.com/feed",
+    "website": "https://www.mentalfloss.com/",
+    "language": "en",
+    "description": "历史、文化与有趣知识",
+    "enabled": false
+  },
+  {
+    "id": "ruanyifeng",
+    "name": "阮一峰的网络日志",
+    "category": "AI与前沿技术",
+    "url": "https://www.ruanyifeng.com/blog/atom.xml",
+    "website": "https://www.ruanyifeng.com/blog/",
+    "language": "zh",
+    "description": "科技爱好者周刊与中文技术随笔",
+    "enabled": true
+  },
+  {
+    "id": "of-dollars-and-data",
+    "name": "Of Dollars And Data",
+    "category": "金融经济",
+    "url": "https://ofdollarsanddata.com/feed/",
+    "website": "https://ofdollarsanddata.com/",
+    "language": "en",
+    "description": "收入、财富、租房与投资，数据以美国为主",
+    "enabled": true
+  },
+  {
+    "id": "a-wealth-of-common-sense",
+    "name": "A Wealth of Common Sense",
+    "category": "金融经济",
+    "url": "https://awealthofcommonsense.com/feed/",
+    "website": "https://awealthofcommonsense.com/",
+    "language": "en",
+    "description": "市场历史与投资行为，含播客和商业合作",
+    "enabled": true
+  }
+]

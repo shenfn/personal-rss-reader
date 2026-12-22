@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "topics": ["agent-workflows", "design", "marketing", "databases"],
+  "chinese_titles": {
+    "agent-browser": "浏览器自动化代理",
+    "find-skills": "技能发现与安装",
+    "chart-designer": "数据图表设计",
+    "remotion-best-practices": "Remotion 最佳实践",
+    "to-spec": "需求规格编写",
+    "programmatic-seo": "程序化搜索引擎优化",
+    "slideshow": "演示幻灯片制作",
+    "chrome-devtools-cli": "Chrome 开发者工具命令行",
+    "vite": "Vite 构建工具",
+    "astrale-cli": "Astrale 命令行"
+  },
+  "categories": [
+    {"name":"AI Agent与开发效率","quota":2,"keywords":["agent","coding","developer","debug","testing","code-review","programming","workflow"]},
+    {"name":"UI设计与审美","quota":1,"keywords":["design","frontend","ui-","ux-","visual","typography","figma"]},
+    {"name":"视频图片与创意制作","quota":1,"keywords":["video","image","animation","remotion","creative","motion","photo"]},
+    {"name":"产品设计与需求分析","quota":1,"keywords":["product","prd","requirements","user-research","roadmap","spec"]},
+    {"name":"商业与市场营销","quota":1,"keywords":["marketing","seo","growth","sales","brand","copywriting","competitor"]},
+    {"name":"金融与数据分析","quota":1,"keywords":["finance","financial","invest","stock","analytics","data-analysis","finance-"]},
+    {"name":"写作办公与知识管理","quota":1,"keywords":["writing","writer","document","slides","spreadsheet","knowledge","notes","obsidian"]},
+    {"name":"自动化与工具集成","quota":1,"keywords":["automation","integration","mcp","cli","api","deploy","github"]},
+    {"name":"随机探索","quota":1,"keywords":[]}
+  ]
+}

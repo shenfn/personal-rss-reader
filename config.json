@@ -1,0 +1,5 @@
+{
+  "refresh_hours": 6,
+  "timeout_seconds": 15,
+  "retries": 2
+}

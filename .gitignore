@@ -1,0 +1,12 @@
+data/
+__pycache__/
+*.pyc
+*.log
+.playwright-cli/
+output/playwright/
+.venv-translation/
+.env
+.env.*
+!.env.example
+feeds.backup-*.json
+feeds-lite.json
